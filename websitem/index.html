@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#100b1a">
+<title>ASTRA MOTORS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css"></head>
+<body>
+<div id="homeView">
+<main class="hero" id="home"><header class="home-topbar"><div class="home-header-left"><button class="menu-btn" id="menuBtn" aria-label="Menüyü aç">☰</button></div><div class="brand">ASTRA <span>MOTORS</span><button class="menu-btn" id="archiveMenuBtn" aria-label="Menüyü aç" style="display:none">☰</button></div><div class="language-slot"><div class="language-picker">
+<button class="language-trigger" id="languageTrigger" type="button" aria-label="Dil seçimi" aria-expanded="false"><img class="language-flag-img" src="https://flagcdn.com/w20/tr.png" srcset="https://flagcdn.com/w40/tr.png 2x" width="20" height="15" alt="TR bayrağı"><span>Türkçe</span><span aria-hidden="true">⌄</span></button>
+<div class="language-menu" id="languageMenu" aria-label="Dil seçenekleri">
+<button type="button" data-lang="tr"><img class="language-flag-img" src="https://flagcdn.com/w20/tr.png" srcset="https://flagcdn.com/w40/tr.png 2x" width="20" height="15" alt="TR bayrağı"> Türkçe</button>
+<button type="button" data-lang="en"><img class="language-flag-img" src="https://flagcdn.com/w20/gb.png" srcset="https://flagcdn.com/w40/gb.png 2x" width="20" height="15" alt="GB bayrağı"> English</button>
+<button type="button" data-lang="de"><img class="language-flag-img" src="https://flagcdn.com/w20/de.png" srcset="https://flagcdn.com/w40/de.png 2x" width="20" height="15" alt="DE bayrağı"> Deutsch</button>
+<button type="button" data-lang="fr"><img class="language-flag-img" src="https://flagcdn.com/w20/fr.png" srcset="https://flagcdn.com/w40/fr.png 2x" width="20" height="15" alt="FR bayrağı"> Français</button>
+<button type="button" data-lang="es"><img class="language-flag-img" src="https://flagcdn.com/w20/es.png" srcset="https://flagcdn.com/w40/es.png 2x" width="20" height="15" alt="ES bayrağı"> Español</button>
+<button type="button" data-lang="it"><img class="language-flag-img" src="https://flagcdn.com/w20/it.png" srcset="https://flagcdn.com/w40/it.png 2x" width="20" height="15" alt="IT bayrağı"> Italiano</button>
+<button type="button" data-lang="ru"><img class="language-flag-img" src="https://flagcdn.com/w20/ru.png" srcset="https://flagcdn.com/w40/ru.png 2x" width="20" height="15" alt="RU bayrağı"> Русский</button>
+<button type="button" data-lang="ar"><img class="language-flag-img" src="https://flagcdn.com/w20/sa.png" srcset="https://flagcdn.com/w40/sa.png 2x" width="20" height="15" alt="SA bayrağı"> العربية</button>
+</div></div></div></header>
+<section class="content"><div class="eyebrow">GÜCÜNÜ YOLDA HİSSET</div><h1>RÜZGÂRI <span>YAKALA.</span></h1><p class="subtitle">GERÇEK MAKİNELER. TEKNİK VERİLER. GÜNCEL FİYATLAR.</p></section>
+<section class="featured"><div class="featured-visual" id="featuredVisual"><div class="visual-mark" id="visualMark">ASTRA</div><div class="visual-model" id="visualModel">KAWASAKI NINJA ZX-6R</div><div class="visual-brand">FEATURED MOTORCYCLE</div></div><div class="details"><div class="number" id="number">ASTRA / 01</div><h2 id="name">NINJA ZX-6R</h2><p id="description">636 cc sıralı dört silindirli supersport.</p><div class="price-line" id="price">1.263.000 TL<small>Türkiye tavsiye edilen liste fiyatı • kontrol tarihi: 19.12.2026</small></div><div class="hero-actions"><button class="primary" id="featuredDetails">MODELİ İNCELE</button></div></div></section>
+<section class="specs"><div class="spec"><div class="spec-label">Motor Hacmi</div><div class="spec-value" id="engine">636 cc</div></div><div class="spec"><div class="spec-label">Maksimum Güç</div><div class="spec-value" id="power">124 PS</div></div><div class="spec"><div class="spec-label">Motor Tipi</div><div class="spec-value" id="type">Sıralı 4</div></div><div class="spec"><div class="spec-label">Kategori</div><div class="spec-value" id="category">Supersport</div></div></section>
+<div class="controls"><button class="arrow" id="prev" aria-label="Önceki model">‹</button><div class="dots" id="dots"></div><button class="arrow" id="next" aria-label="Sonraki model">›</button></div></main>
+
+<footer class="footer"><span>ASTRA MOTORS © 2026</span><span>RIDE WITH ASTRA.</span></footer>
+</div>
+<div id="modelsView" style="display:none">
+
+<header class="page-top"><button class="menu-btn" id="archiveMenuBtn2" aria-label="Menüyü aç">☰</button><div class="brand">ASTRA <span>MOTORS</span></div><div class="page-top-actions"><a class="back-home" href="#">ANA SAYFAYA DÖN</a><div class="language-slot"></div></div></header>
+<section class="section" id="models"><div class="section-head"><div><div class="kicker">ASTRA GARAGE / MODEL ARŞİVİ</div><h2>MODELLERİ KEŞFET.</h2></div><p>Modelleri markaya veya kategoriye göre filtrele. Bir motosiklete dokunarak fotoğrafını, fiyatını ve teknik özelliklerini incele.</p></div>
+<div class="toolbar"><input class="search" id="search" placeholder="Marka veya model ara…" aria-label="Model ara"><select class="filter" id="brandFilter"><option value="all">Tüm markalar</option></select><select class="filter" id="catFilter"><option value="all">Tüm kategoriler</option><option>Supersport</option><option>Naked</option><option>Adventure</option><option>Touring</option><option>Hypernaked</option></select><div class="count" id="count">39 MODEL</div></div>
+<div class="model-grid" id="modelGrid"></div><p class="note">Fiyatlar 19.12.2026 tarihinde erişilebilen Türkiye liste fiyatlarıdır; model yılı, versiyon ve kampanyaya göre değişebilir. Kaynakta yayımlanmayan fiyatlar ayrıca belirtilmiştir. Fotoğraflar model bazında seçilmiştir ve internet bağlantısı gerektirir.</p></section>
+<footer class="footer"><span>ASTRA MOTORS © 2026</span><span>RIDE WITH ASTRA.</span></footer>
+
+</div>
+
+ <div id="equipmentView" style="display:none">
+  <header class="page-top"><button class="menu-btn" id="equipmentMenuBtn" aria-label="Menüyü aç">☰</button><div class="brand">ASTRA <span>MOTORS</span></div><div class="page-top-actions"><button class="back-home" id="equipmentBackHome">ANA SAYFAYA DÖN</button><div class="language-slot"></div></div></header>
+  <section class="section" id="equipmentSection">
+   <div class="section-head"><div><div class="kicker">ASTRA GARAGE / SÜRÜCÜ EKİPMANLARI</div><h2>EKİPMANLARINI SEÇ.</h2></div><p>Fiyat/performans odaklı kask, eldiven, korumalı kıyafet ve motosiklet ayakkabısı önerileri.</p></div>
+   <div class="equipment-tabs" role="tablist" aria-label="Ekipman kategorileri">
+    <button class="equipment-tab active" data-category="Kasklar">Kasklar</button><button class="equipment-tab" data-category="Eldivenler">Eldivenler</button><button class="equipment-tab" data-category="Kıyafetler">Kıyafetler</button><button class="equipment-tab" data-category="Ayakkabılar">Ayakkabılar</button>
+   </div>
+   <div class="equipment-grid" id="equipmentGrid"></div>
+    <p class="note">Ürün açıklamalarındaki koruma standardı ve beden bilgilerini satın almadan önce kontrol et. Kaskta ECE 22.06, eldivende EN 13594, montta EN 17092, botta EN 13634 etiketini ara.</p>
+   <p class="note">Fiyat ve sertifika bilgileri için: <a href="https://motorcukiyafeti.com/rehber/butceye-gore-tam-motosiklet-ekipman-seti" target="_blank" rel="noopener">Motorcu Kıyafeti bütçe rehberi</a> · <a href="https://www.motoron.com.tr/motosiklet-ekipmanlari/" target="_blank" rel="noopener">Motoron ekipman rehberi</a></p>
+  </section>
+  <footer class="footer"><span>ASTRA MOTORS © 2026</span><span>RIDE WITH ASTRA.</span></footer>
+ </div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalName"><div class="modal-box"><button class="modal-close" id="modalClose" aria-label="Kapat">×</button><div class="modal-brand" id="modalBrand">ASTRA GARAGE</div><h3 id="modalName">Motosiklet</h3><img class="modal-photo" id="modalPhoto" alt="Motosiklet fotoğrafı"><p class="modal-sub" id="modalDesc"></p><div class="modal-price" id="modalPrice"></div><div class="modal-specs"><div class="modal-spec"><span>Motor hacmi</span><b id="modalCc"></b></div><div class="modal-spec"><span>Maksimum güç</span><b id="modalPower"></b></div><div class="modal-spec"><span>Motor düzeni</span><b id="modalType"></b></div><div class="modal-spec"><span>Kategori</span><b id="modalCat"></b></div></div><a class="modal-link" id="officialLink" href="#" target="_blank" rel="noopener">Resmî model sayfasını aç ↗</a></div></div>
+
+<div class="menu-drawer-backdrop" id="menuBackdrop" aria-hidden="true"><aside class="menu-drawer" aria-label="Ana menü"><div class="drawer-top"><div class="brand">ASTRA <span>MOTORS</span></div><button class="drawer-close" id="drawerClose" aria-label="Menüyü kapat">×</button></div><div class="drawer-label">NAVİGASYON</div><button class="drawer-link" id="drawerHome"><span>⌂</span> Ana sayfa</button><button class="drawer-link" id="drawerModels"><span>◈</span> Modelleri keşfet</button><button class="drawer-link" id="drawerEquipment"><span>♧</span> Ekipmanlar</button><div class="drawer-label">GÖRÜNÜM</div><button class="drawer-link" id="drawerSettings"><span>⚙</span> Ayarlar ve temalar</button><p style="color:var(--muted);font-size:10px;line-height:1.6;margin:25px 4px 0">ASTRA MOTORS · Sürüşün tarzını seç.</p></aside></div>
+<div class="settings-backdrop" id="settingsBackdrop" role="dialog" aria-modal="true" aria-labelledby="settingsTitle"><section class="settings-panel"><div class="settings-head"><h2 id="settingsTitle">Görünüm ayarları</h2><button class="drawer-close" id="settingsClose" aria-label="Ayarları kapat">×</button></div><p class="settings-sub">Sitenin görünümünü istediğin gibi değiştir. Kış temasında hafif kar efekti de açılır.</p><div class="theme-options"><button class="theme-choice" data-theme="default"><i class="theme-swatch"></i>ASTRA Original</button><button class="theme-choice" data-theme="winter"><i class="theme-swatch winter"></i>Kış / Kar yağışı</button><button class="theme-choice" data-theme="purple"><i class="theme-swatch purple"></i>Gece Moru</button><button class="theme-choice" data-theme="sunset"><i class="theme-swatch sunset"></i gün batımı</button></div></section></div>
+<div id="snowLayer" aria-hidden="true"></div>
+
+
+<div id="google_translate_element" style="display:none"></div>
+
+
+
+
+
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/google-translate.js"></script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
+<script src="js/language-picker.js"></script>
+<script src="js/rates.js"></script>
+</body></html>
